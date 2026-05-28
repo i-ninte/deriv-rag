@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "question": "What authentication methods does the API support?",
+    "retrieved_chunks": [
+      {
+        "chunk_id": "doc_000_chunk_000",
+        "doc_id": "doc_000",
+        "score": 0.6813,
+        "text": "# Authentication\n\n## Overview\n\nDevPlatform supports multiple authentication methods to secure your API access.\n\n## API Key Authentication\n\nAPI keys are the simplest way to authenticate requests.\n\n- Generate API keys from the dashboard under Settings > API Keys\n- Include the key in the `X-API-Key` header\n- Keys can be scoped to specific permissions (read, write, admin)\n- Each account can have up to 10 active API keys\n- Keys can be revoked at any time from the dashboard\n\nExample request:\n```\ncurl"
+      },
+      {
+        "chunk_id": "doc_000_chunk_001",
+        "doc_id": "doc_000",
+        "score": 0.6064,
+        "text": "ime from the dashboard\n\nExample request:\n```\ncurl -H \"X-API-Key: your_api_key_here\" https://api.devplatform.io/v1/resources\n```\n\n## OAuth 2.0\n\nFor applications that need to act on behalf of users, we support OAuth 2.0.\n\nSupported grant types:\n- Authorization Code (recommended for web apps)\n- Client Credentials (for server-to-server)\n- PKCE (recommended for mobile and single-page apps)\n\nOAuth endpoints:\n- Authorization: `https://auth.devplatform.io/oauth/authorize`\n- Token: `https://auth.devplatf"
+      },
+      {
+        "chunk_id": "doc_000_chunk_003",
+        "doc_id": "doc_000",
+        "score": 0.6046,
+        "text": "`aud` claims\n- Maximum token lifetime: 24 hours\n\n## Multi-Factor Authentication (MFA)\n\nMFA is available for dashboard access and can be required for API operations.\n\nSupported MFA methods:\n- TOTP (Time-based One-Time Password) via authenticator apps\n- SMS verification (Pro and Enterprise tiers only)\n- Hardware security keys (Enterprise tier only)\n\n## IP Allowlisting\n\nEnterprise customers can restrict API access to specific IP addresses.\n\n- Configure IP ranges in the dashboard under Security > I"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "question": "How long are webhook delivery logs retained?",
+    "retrieved_chunks": [
+      {
+        "chunk_id": "doc_004_chunk_004",
+        "doc_id": "doc_004",
+        "score": 0.7431,
+        "text": "s\n- Enterprise tier: 90 days\n\nLogs include:\n- Timestamp\n- Event type\n- HTTP status code\n- Response body (first 1KB)\n- Delivery latency\n\nAccess logs from Dashboard > Webhooks > Delivery Logs.\n\n## Rate Limits\n\nWebhook delivery is subject to the following limits:\n\n- Maximum 1,000 deliveries per minute per endpoint\n- Maximum payload size: 256 KB\n- Timeout: 30 seconds\n\n## Best Practices\n\n- Always verify webhook signatures\n- Respond quickly (under 5 seconds ideally)\n- Use a queue to process webhooks a"
+      },
+      {
+        "chunk_id": "doc_004_chunk_003",
+        "doc_id": "doc_004",
+        "score": 0.6927,
+        "text": "e by computing HMAC-SHA256 of the raw request body using your signing secret.\n\n## Delivery and Retry Policy\n\n- First delivery attempt: Immediate\n- Retry schedule: 1 minute, 5 minutes, 30 minutes, 2 hours, 24 hours\n- Maximum retry attempts: 5\n- Failed deliveries after all retries are logged but not retried further\n\n## Webhook Delivery Logs\n\nDelivery logs are retained for different periods based on your plan:\n\n- Free tier: 3 days\n- Pro tier: 30 days\n- Enterprise tier: 90 days\n\nLogs include:\n- Time"
+      },
+      {
+        "chunk_id": "doc_001_chunk_000",
+        "doc_id": "doc_001",
+        "score": 0.6745,
+        "text": "# Data Retention\n\n## Overview\n\nDevPlatform has clear data retention policies to help you comply with privacy regulations and manage storage efficiently.\n\n## Default Retention Periods\n\n| Data Type | Free Tier | Pro Tier | Enterprise Tier |\n|-----------|-----------|----------|-----------------|\n| API Request Logs | 7 days | 30 days | 1 year |\n| Webhook Delivery Logs | 3 days | 30 days | 90 days |\n| Audit Logs | Not available | 90 days | 2 years |\n| User Data | Account lifetime | Account lifetime |"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Is there a free plan for startups?",
+    "retrieved_chunks": [
+      {
+        "chunk_id": "doc_002_chunk_003",
+        "doc_id": "doc_002",
+        "score": 0.6961,
+        "text": "scount on Pro tier for the first 12 months\n- Requirements: Less than $5M in funding, less than 50 employees\n- Application required through our website\n\nNote: There is no completely free plan for startups. The Startup Program provides a discount on the Pro tier, not free access.\n\n## Billing\n\n- All paid plans are billed monthly\n- Annual billing available with 15% discount\n- Overages are charged at standard per-unit rates\n- Invoices are sent on the 1st of each month"
+      },
+      {
+        "chunk_id": "doc_002_chunk_002",
+        "doc_id": "doc_002",
+        "score": 0.6287,
+        "text": "Price: Custom pricing (contact sales)\n- API Calls: Unlimited\n- Webhooks: Unlimited deliveries\n- Data Storage: Unlimited\n- Support: Dedicated account manager, 1-hour response time SLA\n- Rate Limit: 1,000 requests per minute (can be increased on request)\n- Additional Features: SSO integration, audit logs, custom SLAs, on-premise deployment option\n\n## Startup Program\n\nWe offer a special Startup Program for qualifying early-stage companies:\n\n- 50% discount on Pro tier for the first 12 months\n- Requi"
+      },
+      {
+        "chunk_id": "doc_002_chunk_000",
+        "doc_id": "doc_002",
+        "score": 0.6214,
+        "text": "# Pricing Plans\n\n## Overview\n\nDevPlatform offers three pricing tiers designed to scale with your business needs.\n\n## Free Tier\n\nThe Free tier is designed for individual developers and small projects.\n\n- API Calls: 1,000 requests per month\n- Webhooks: 100 deliveries per month\n- Data Storage: 100 MB\n- Support: Community forums only\n- Rate Limit: 10 requests per minute\n\nThe Free tier does not include SLA guarantees or priority support.\n\n## Pro Tier\n\nThe Pro tier is designed for growing startups and"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "question": "What happens if I exceed the rate limit?",
+    "retrieved_chunks": [
+      {
+        "chunk_id": "doc_003_chunk_000",
+        "doc_id": "doc_003",
+        "score": 0.6514,
+        "text": "# Rate Limits\n\n## Overview\n\nRate limits protect the platform and ensure fair usage across all customers.\n\n## Rate Limit Tiers\n\nRate limits vary by pricing plan:\n\n| Plan | Requests per Minute | Requests per Day |\n|------|--------------------:|----------------:|\n| Free | 10 | 1,000 |\n| Pro | 100 | 100,000 |\n| Enterprise | 1,000+ | Unlimited |\n\nEnterprise customers can request custom rate limits by contacting their account manager.\n\n## Rate Limit Headers\n\nEvery API response includes rate limit info"
+      },
+      {
+        "chunk_id": "doc_003_chunk_002",
+        "doc_id": "doc_003",
+        "score": 0.6464,
+        "text": "eturns HTTP status code 429 (Too Many Requests)\n2. The response body contains:\n```json\n{\n  \"error\": \"rate_limit_exceeded\",\n  \"message\": \"You have exceeded the rate limit. Please retry after 60 seconds.\",\n  \"retry_after\": 60\n}\n```\n3. The `Retry-After` header indicates seconds until you can retry\n\n## Handling Rate Limits\n\nBest practices for handling rate limits:\n\n1. **Implement exponential backoff**: Start with 1 second delay, double on each retry\n2."
+      },
+      {
+        "chunk_id": "doc_003_chunk_001",
+        "doc_id": "doc_003",
+        "score": 0.6326,
+        "text": "aders\n\nEvery API response includes rate limit information:\n\n```\nX-RateLimit-Limit: 100\nX-RateLimit-Remaining: 95\nX-RateLimit-Reset: 1705312800\n```\n\n- `X-RateLimit-Limit`: Maximum requests allowed in the current window\n- `X-RateLimit-Remaining`: Requests remaining in the current window\n- `X-RateLimit-Reset`: Unix timestamp when the limit resets\n\n## Exceeding Rate Limits\n\nWhen you exceed the rate limit:\n\n1. The API returns HTTP status code 429 (Too Many Requests)\n2."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Can I delete customer data immediately on request?",
+    "retrieved_chunks": [
+      {
+        "chunk_id": "doc_001_chunk_003",
+        "doc_id": "doc_001",
+        "score": 0.6597,
+        "text": "will receive email confirmation when deletion is complete\n\nNote: Customer data cannot be deleted immediately on request. The processing time is up to 72 hours to ensure complete removal across all systems including backups.\n\n## Data Export\n\nBefore deletion, you can export your data:\n\n- Export formats: JSON, CSV\n- Includes all resources, settings, and logs within retention period\n- Large exports are delivered via secure download link\n- Export requests are processed within 24 hours\n\n## Backup and"
+      },
+      {
+        "chunk_id": "doc_001_chunk_002",
+        "doc_id": "doc_001",
+        "score": 0.6283,
+        "text": "se the DELETE endpoint for individual resources\n2. **Bulk Deletion**: Use the bulk delete endpoint (up to 1,000 items per request)\n3. **Account Data**: Request full account data deletion through support\n\n### Customer Data Deletion Requests\n\nTo comply with GDPR and similar regulations:\n\n- Submit deletion requests through Dashboard > Privacy > Data Deletion\n- Requests are processed within 72 hours\n- Deletion is permanent and cannot be undone\n- You will receive email confirmation when deletion is c"
+      },
+      {
+        "chunk_id": "doc_001_chunk_001",
+        "doc_id": "doc_001",
+        "score": 0.6077,
+        "text": "User Data | Account lifetime | Account lifetime | Account lifetime |\n| Deleted Resources | 30 days (soft delete) | 30 days (soft delete) | Configurable |\n\n## Data Deletion\n\n### Automatic Deletion\n\nData is automatically purged after the retention period expires. This process runs daily at 00:00 UTC.\n\n### Manual Deletion\n\nYou can delete data before the retention period expires:\n\n1. **Single Resource**: Use the DELETE endpoint for individual resources\n2."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Does the platform support GraphQL subscriptions?",
+    "retrieved_chunks": [
+      {
+        "chunk_id": "doc_004_chunk_000",
+        "doc_id": "doc_004",
+        "score": 0.5798,
+        "text": "# Webhooks\n\n## Overview\n\nWebhooks allow your application to receive real-time notifications when events occur in DevPlatform.\n\n## Setting Up Webhooks\n\n1. Navigate to Settings > Webhooks in the dashboard\n2. Click \"Add Endpoint\"\n3. Enter your endpoint URL (must be HTTPS)\n4. Select the events you want to receive\n5. Save the configuration\n\nYour endpoint must respond with a 2xx status code within 30 seconds.\n\n## Webhook Events\n\nAvailable event types:\n\n### Resource Events\n- `resource.created` - A new"
+      },
+      {
+        "chunk_id": "doc_004_chunk_005",
+        "doc_id": "doc_004",
+        "score": 0.5597,
+        "text": "conds ideally)\n- Use a queue to process webhooks asynchronously\n- Implement idempotency using the event ID\n- Monitor your endpoint health"
+      },
+      {
+        "chunk_id": "doc_002_chunk_002",
+        "doc_id": "doc_002",
+        "score": 0.5581,
+        "text": "Price: Custom pricing (contact sales)\n- API Calls: Unlimited\n- Webhooks: Unlimited deliveries\n- Data Storage: Unlimited\n- Support: Dedicated account manager, 1-hour response time SLA\n- Rate Limit: 1,000 requests per minute (can be increased on request)\n- Additional Features: SSO integration, audit logs, custom SLAs, on-premise deployment option\n\n## Startup Program\n\nWe offer a special Startup Program for qualifying early-stage companies:\n\n- 50% discount on Pro tier for the first 12 months\n- Requi"
+      }
+    ]
+  }
+]

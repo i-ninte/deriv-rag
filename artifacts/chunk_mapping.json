@@ -1,0 +1,33 @@
+{
+  "chunk_ids": [
+    "doc_000_chunk_000",
+    "doc_000_chunk_001",
+    "doc_000_chunk_002",
+    "doc_000_chunk_003",
+    "doc_000_chunk_004",
+    "doc_001_chunk_000",
+    "doc_001_chunk_001",
+    "doc_001_chunk_002",
+    "doc_001_chunk_003",
+    "doc_001_chunk_004",
+    "doc_001_chunk_005",
+    "doc_001_chunk_006",
+    "doc_002_chunk_000",
+    "doc_002_chunk_001",
+    "doc_002_chunk_002",
+    "doc_002_chunk_003",
+    "doc_003_chunk_000",
+    "doc_003_chunk_001",
+    "doc_003_chunk_002",
+    "doc_003_chunk_003",
+    "doc_003_chunk_004",
+    "doc_003_chunk_005",
+    "doc_004_chunk_000",
+    "doc_004_chunk_001",
+    "doc_004_chunk_002",
+    "doc_004_chunk_003",
+    "doc_004_chunk_004",
+    "doc_004_chunk_005"
+  ],
+  "dimension": 3072
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "question": "What authentication methods does the API support?",
+    "answer": "DevPlatform supports API Key Authentication and OAuth 2.0 [doc_000_chunk_000, doc_000_chunk_001, doc_000_chunk_002]. Additionally, Multi-Factor Authentication (MFA) is available for dashboard access and can be required for API operations, with supported methods including TOTP, SMS verification (Pro and Enterprise tiers), and hardware security keys (Enterprise tier) [doc_000_chunk_003]. IP Allowlisting is also supported for Enterprise customers [doc_000_chunk_003].",
+    "supported": true,
+    "citations": [
+      "doc_000_chunk_000",
+      "doc_000_chunk_001",
+      "doc_000_chunk_002",
+      "doc_000_chunk_003"
+    ]
+  },
+  {
+    "id": 2,
+    "question": "How long are webhook delivery logs retained?",
+    "answer": "Webhook delivery logs are retained for 3 days on the Free tier, 30 days on the Pro tier, and 90 days on the Enterprise tier [doc_004_chunk_003, doc_001_chunk_000].",
+    "supported": true,
+    "citations": [
+      "doc_004_chunk_003",
+      "doc_001_chunk_000"
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Is there a free plan for startups?",
+    "answer": "No, there is no completely free plan for startups. The Startup Program offers a 50% discount on the Pro tier for the first 12 months for qualifying companies [doc_002_chunk_003].",
+    "supported": true,
+    "citations": [
+      "doc_002_chunk_003"
+    ]
+  },
+  {
+    "id": 4,
+    "question": "What happens if I exceed the rate limit?",
+    "answer": "If you exceed the rate limit, the API will return an HTTP status code of 429 (Too Many Requests). The response body will contain a JSON object with details about the error, including a message indicating that you've exceeded the rate limit and a `retry_after` value specifying the number of seconds until you can retry. The `Retry-After` header will also indicate the time in seconds until you can retry [doc_003_chunk_002].",
+    "supported": true,
+    "citations": [
+      "doc_003_chunk_002"
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Can I delete customer data immediately on request?",
+    "answer": "No, customer data cannot be deleted immediately on request. The processing time is up to 72 hours to ensure complete removal across all systems, including backups [doc_001_chunk_003].",
+    "supported": true,
+    "citations": [
+      "doc_001_chunk_003"
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Does the platform support GraphQL subscriptions?",
+    "answer": "The knowledge base does not provide enough information to answer this.",
+    "supported": false,
+    "citations": []
+  }
+]
