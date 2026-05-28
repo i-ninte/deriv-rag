@@ -1,10 +1,8 @@
 [
   {
     "id": 1,
-    "passed": false,
-    "issues": [
-      "Citation 'doc_000_chunk_002' not in retrieved chunks"
-    ]
+    "passed": true,
+    "issues": []
   },
   {
     "id": 2,
